@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkinMatch — Rotina personalizada de skincare</title>
+  <meta name="description" content="SkinMatch: consultoria digital de skincare. Rotinas personalizadas, sugestões de produtos e alertas de promoções." />
+
+  <style>
+    :root{
+      --bg:#faf7f9;
+      --accent:#e58ca5;
+      --muted:#777;
+      --card:#fff;
+      --radius:14px;
+      --maxw:960px;
+      --gap:20px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background:var(--bg);
+      color:#222;
+      margin:0;
+      padding:28px;
+      display:flex;
+      justify-content:center;
+    }
+    .site{width:100%;max-width:var(--maxw)}
+    header{text-align:center;margin-bottom:28px}
+    .logo{
+      width:70px;height:70px;
+      margin:0 auto 12px;
+      background:var(--accent);
+      border-radius:16px;
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:22px;
+      box-shadow:0 4px 12px rgba(229,140,165,0.25);
+    }
+    h1{margin:0;font-size:30px;color:var(--accent)}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .hero{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:22px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:18px;
+      align-items:center;
+      box-shadow:0 8px 24px rgba(50,50,70,0.08);
+      margin-bottom:24px;
+    }
+    .hero h2{color:var(--accent);margin:0 0 10px}
+    .hero p{color:var(--muted);margin:0 0 12px}
+    .btn{
+      background:var(--accent);
+      color:white;
+      border:none;
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:600;
+      cursor:pointer;
+    }
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:24px}
+    .feature{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:0 4px 14px rgba(0,0,0,0.05)}
+    .feature h4{margin:0 0 8px;color:var(--accent)}
+    .feature p{margin:0;color:var(--muted)}
+    .form-wrapper{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 8px 24px rgba(50,50,70,0.08)}
+    .form-wrapper h3{margin-top:0;color:var(--accent)}
+    iframe{width:100%;height:600px;border:none;border-radius:var(--radius)}
+    footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+    @media(max-width:768px){.hero{grid-template-columns:1fr;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="logo">SM</div>
+      <h1>SkinMatch</h1>
+      <p class="lead">Descubra a rotina de skincare perfeita para você ✨</p>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Cuidados de pele sem desperdício</h2>
+        <p>O SkinMatch cria uma rotina personalizada, sugere produtos compatíveis, compara preços e envia alertas de promoções. Inscreva-se para participar do teste inicial!</p>
+        <button class="btn" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Quero participar</button>
+      </div>
+      <div>
+        <!-- IMAGEM SUBSTITUÍDA AQUI -->
+        <img src="produtos.jpg" alt="SkinMatch" style="width:100%;border-radius:var(--radius)">
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h4>Rotinas personalizadas</h4>
+        <p>Planos sob medida para sua pele, sem achismos.</p>
+      </div>
+      <div class="feature">
+        <h4>Comparação de preços</h4>
+        <p>Veja onde comprar os melhores produtos pelo melhor valor.</p>
+      </div>
+      <div class="feature">
+        <h4>Alertas de promoções</h4>
+        <p>Receba só notificações que realmente valem a pena.</p>
+      </div>
+    </section>
+
+    <section id="form" class="form-wrapper">
+      <h3>Cadastre-se para participar</h3>
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScWejdsQMMkDs4rkyUwXnpMUdoakkfdt__FfyE8aSO6MLu13Q/viewform?embedded=true"></iframe>
+    </section>
+
+    <footer>
+      © 2025 SkinMatch — MVP
+    </footer>
+  </div>
+</body>
+</html>
